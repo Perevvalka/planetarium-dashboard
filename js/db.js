@@ -894,6 +894,28 @@
       "authors": [
         "artem-ermolaev"
       ]
+    },
+    {
+      "id": "svoya-muzyka",
+      "title": "Своя музыка",
+      "url": "https://arutyunov.info/ru/music",
+      "authors": [
+        "zhenya-arutyunov"
+      ]
+    },
+    {
+      "id": "interaktivnaya-installyatsiya-fabrika-igr",
+      "title": "Интерактивная инсталляция «Фабрика игр»",
+      "authors": [
+        "igor"
+      ]
+    },
+    {
+      "id": "vizualizatsiya-promptov-na-kanvase",
+      "title": "Визуализация промптов на канвасе",
+      "authors": [
+        "lesha-nikitin"
+      ]
     }
   ],
   "meetings": [
@@ -1155,6 +1177,11 @@
       "date": "2026-11-19",
       "type": "weekly",
       "minutes": 49
+    },
+    {
+      "date": "2026-11-26",
+      "type": "weekly",
+      "minutes": 61
     }
   ],
   "attendance": {
@@ -1720,6 +1747,22 @@
       "kristina-dunina",
       "kristina-marchenko",
       "lesha-nikitin",
+      "pavel-s",
+      "polina-volkova",
+      "polina-perevalova",
+      "rustam-mushraipov"
+    ],
+    "2026-11-26": [
+      "artem-ermolaev",
+      "danya-samoylenko",
+      "denis-lapin",
+      "dmitriy-sivuhin",
+      "evgeniy-smirnov",
+      "zhenya-arutyunov",
+      "igor",
+      "kristina-marchenko",
+      "lesha-nikitin",
+      "magomed-vagabov",
       "pavel-s",
       "polina-volkova",
       "polina-perevalova",
@@ -2667,6 +2710,46 @@
         "artem-ermolaev"
       ],
       "minutes": 6,
+      "format": 2
+    },
+    {
+      "id": "demo-103",
+      "meeting": "2026-11-26",
+      "project": "svoya-muzyka",
+      "presenters": [
+        "zhenya-arutyunov"
+      ],
+      "minutes": 7,
+      "format": 4
+    },
+    {
+      "id": "demo-104",
+      "meeting": "2026-11-26",
+      "project": "interaktivnaya-installyatsiya-fabrika-igr",
+      "presenters": [
+        "igor"
+      ],
+      "minutes": 6,
+      "format": 2
+    },
+    {
+      "id": "demo-105",
+      "meeting": "2026-11-26",
+      "project": "vizualizatsiya-promptov-na-kanvase",
+      "presenters": [
+        "lesha-nikitin"
+      ],
+      "minutes": 7,
+      "format": 2
+    },
+    {
+      "id": "demo-106",
+      "meeting": "2026-11-26",
+      "project": "arhiv-tipografiki-uzbekistana",
+      "presenters": [
+        "rustam-mushraipov"
+      ],
+      "minutes": 7,
       "format": 2
     }
   ],
