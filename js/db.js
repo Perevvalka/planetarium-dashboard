@@ -105,8 +105,7 @@
     },
     {
       "id": "evgeniy-smirnov",
-      "name": "Евгений Смирнов",
-      "active": true
+      "name": "Евгений Смирнов"
     },
     {
       "id": "egor-veselov",
@@ -124,8 +123,7 @@
     },
     {
       "id": "zhanna-belousova",
-      "name": "Жанна Белоусова",
-      "active": true
+      "name": "Жанна Белоусова"
     },
     {
       "id": "zhenya-arutyunov",
@@ -203,7 +201,8 @@
     },
     {
       "id": "masha-troitskaya",
-      "name": "Маша Троицкая"
+      "name": "Маша Троицкая",
+      "active": true
     },
     {
       "id": "nadya-tkacheva",
@@ -275,8 +274,7 @@
     },
     {
       "id": "sasha-permyakov",
-      "name": "Саша Пермяков",
-      "active": true
+      "name": "Саша Пермяков"
     },
     {
       "id": "mariya-gribova",
@@ -285,13 +283,11 @@
     },
     {
       "id": "nikita-breyk",
-      "name": "Никита Брейк",
-      "active": true
+      "name": "Никита Брейк"
     },
     {
       "id": "stas-dayneko",
-      "name": "Стас Дайнеко",
-      "active": true
+      "name": "Стас Дайнеко"
     },
     {
       "id": "natalya",
@@ -315,7 +311,8 @@
     },
     {
       "id": "polina-volkova",
-      "name": "Полина Волкова"
+      "name": "Полина Волкова",
+      "active": true
     },
     {
       "id": "kristina",
@@ -328,7 +325,8 @@
     },
     {
       "id": "igor",
-      "name": "Игорь"
+      "name": "Игорь",
+      "active": true
     },
     {
       "id": "katya",
@@ -336,7 +334,8 @@
     },
     {
       "id": "denis-lapin",
-      "name": "Денис Лапин"
+      "name": "Денис Лапин",
+      "active": true
     }
   ],
   "projects": [
@@ -1181,7 +1180,7 @@
     {
       "date": "2026-11-26",
       "type": "weekly",
-      "minutes": 61
+      "minutes": 53
     }
   ],
   "attendance": {
