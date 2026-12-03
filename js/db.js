@@ -336,6 +336,10 @@
       "id": "denis-lapin",
       "name": "Денис Лапин",
       "active": true
+    },
+    {
+      "id": "anton-kostylev",
+      "name": "Антон Костылев"
     }
   ],
   "projects": [
@@ -1181,6 +1185,11 @@
       "date": "2026-11-26",
       "type": "weekly",
       "minutes": 53
+    },
+    {
+      "date": "2026-12-03",
+      "type": "weekly",
+      "minutes": 52
     }
   ],
   "attendance": {
@@ -1764,6 +1773,19 @@
       "magomed-vagabov",
       "pavel-s",
       "polina-volkova",
+      "polina-perevalova",
+      "rustam-mushraipov"
+    ],
+    "2026-12-03": [
+      "adam-arutyunov",
+      "anton-kostylev",
+      "artem-ermolaev",
+      "dmitriy-sivuhin",
+      "zhenya-arutyunov",
+      "igor",
+      "kristina-marchenko",
+      "lesha-nikitin",
+      "marat-habibulin",
       "polina-perevalova",
       "rustam-mushraipov"
     ]
@@ -2749,6 +2771,46 @@
         "rustam-mushraipov"
       ],
       "minutes": 7,
+      "format": 2
+    },
+    {
+      "id": "demo-107",
+      "meeting": "2026-12-03",
+      "project": "deeptalk",
+      "presenters": [
+        "zhenya-arutyunov"
+      ],
+      "minutes": 12,
+      "format": 4
+    },
+    {
+      "id": "demo-108",
+      "meeting": "2026-12-03",
+      "project": "aside",
+      "presenters": [
+        "lesha-nikitin"
+      ],
+      "minutes": 2,
+      "format": 4
+    },
+    {
+      "id": "demo-109",
+      "meeting": "2026-12-03",
+      "project": "tekstovaya-versiya-lektsii",
+      "presenters": [
+        "adam-arutyunov"
+      ],
+      "minutes": 8,
+      "format": 4
+    },
+    {
+      "id": "demo-110",
+      "meeting": "2026-12-03",
+      "project": "rassylka-intuitsii",
+      "presenters": [
+        "polina-perevalova"
+      ],
+      "minutes": 6,
       "format": 2
     }
   ],
