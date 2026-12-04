@@ -727,7 +727,8 @@
     },
     {
       "id": "tekstovaya-versiya-lektsii",
-      "title": "Текстовая версия лекции",
+      "title": "The Freight Train",
+      "url": "https://adam.ci/train/",
       "authors": [
         "adam-arutyunov"
       ]
