@@ -340,6 +340,10 @@
     {
       "id": "anton-kostylev",
       "name": "Антон Костылев"
+    },
+    {
+      "id": "elena-babikova",
+      "name": "Елена Бабикова"
     }
   ],
   "projects": [
@@ -920,6 +924,34 @@
       "authors": [
         "lesha-nikitin"
       ]
+    },
+    {
+      "id": "svoy-daw",
+      "title": "Свой DAW",
+      "authors": [
+        "zhenya-arutyunov"
+      ]
+    },
+    {
+      "id": "instagram-serial-pro-moy-2017-god",
+      "title": "Инстаграм-сериал про мой 2017 год",
+      "authors": [
+        "kristina-marchenko"
+      ]
+    },
+    {
+      "id": "svoy-sayt-4",
+      "title": "Свой сайт",
+      "authors": [
+        "marat-habibulin"
+      ]
+    },
+    {
+      "id": "tinder-dlya-fotok-chistka-fotoplenki",
+      "title": "Тиндер для фоток. Чистка фотоплёнки",
+      "authors": [
+        "marat-habibulin"
+      ]
     }
   ],
   "meetings": [
@@ -1191,6 +1223,11 @@
       "date": "2026-12-03",
       "type": "weekly",
       "minutes": 52
+    },
+    {
+      "date": "2026-12-10",
+      "type": "weekly",
+      "minutes": 65
     }
   ],
   "attendance": {
@@ -1787,6 +1824,19 @@
       "kristina-marchenko",
       "lesha-nikitin",
       "marat-habibulin",
+      "polina-perevalova",
+      "rustam-mushraipov"
+    ],
+    "2026-12-10": [
+      "artem-ermolaev",
+      "denis-lapin",
+      "dmitriy-sivuhin",
+      "elena-babikova",
+      "zhenya-arutyunov",
+      "kristina-dunina",
+      "kristina-marchenko",
+      "marat-habibulin",
+      "pavel-s",
       "polina-perevalova",
       "rustam-mushraipov"
     ]
@@ -2813,6 +2863,76 @@
       ],
       "minutes": 6,
       "format": 2
+    },
+    {
+      "id": "demo-111",
+      "meeting": "2026-12-10",
+      "project": "svoy-daw",
+      "presenters": [
+        "zhenya-arutyunov"
+      ],
+      "minutes": 10,
+      "format": 2
+    },
+    {
+      "id": "demo-112",
+      "meeting": "2026-12-10",
+      "project": "instagram-serial-pro-moy-2017-god",
+      "presenters": [
+        "kristina-marchenko"
+      ],
+      "minutes": 5,
+      "format": 2
+    },
+    {
+      "id": "demo-113",
+      "meeting": "2026-12-10",
+      "project": "ernolaev-space-svoy-sayt",
+      "presenters": [
+        "artem-ermolaev"
+      ],
+      "minutes": 17,
+      "format": 4
+    },
+    {
+      "id": "demo-114",
+      "meeting": "2026-12-10",
+      "project": "svoy-sayt-4",
+      "presenters": [
+        "marat-habibulin"
+      ],
+      "minutes": 4,
+      "format": 1
+    },
+    {
+      "id": "demo-115",
+      "meeting": "2026-12-10",
+      "project": "igra-shpion-sredi-nas",
+      "presenters": [
+        "marat-habibulin"
+      ],
+      "minutes": 6,
+      "format": 4
+    },
+    {
+      "id": "demo-116",
+      "meeting": "2026-12-10",
+      "project": "tinder-dlya-fotok-chistka-fotoplenki",
+      "presenters": [
+        "marat-habibulin"
+      ],
+      "minutes": 2,
+      "format": 2
+    },
+    {
+      "id": "demo-117",
+      "meeting": "2026-12-10",
+      "project": "polina-hochet-uchitsya-vo-frantsii",
+      "presenters": [
+        "polina-perevalova"
+      ],
+      "minutes": 1,
+      "format": 4
     }
   ],
   "feedback": [
