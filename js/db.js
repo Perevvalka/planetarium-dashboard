@@ -952,6 +952,29 @@
       "authors": [
         "marat-habibulin"
       ]
+    },
+    {
+      "id": "smaz",
+      "title": "Smaz",
+      "url": "https://apps.apple.com/us/app/id6846824285",
+      "authors": [
+        "artem-ermolaev"
+      ]
+    },
+    {
+      "id": "napisanie-muzyki",
+      "title": "Написание музыки",
+      "authors": [
+        "kristina-dunina"
+      ]
+    },
+    {
+      "id": "portfolio-2",
+      "title": "Портфолио",
+      "url": "https://simbarus.com/",
+      "authors": [
+        "ruslan-mamedov"
+      ]
     }
   ],
   "meetings": [
@@ -1228,6 +1251,11 @@
       "date": "2026-12-10",
       "type": "weekly",
       "minutes": 65
+    },
+    {
+      "date": "2026-12-17",
+      "type": "weekly",
+      "minutes": 39
     }
   ],
   "attendance": {
@@ -1838,6 +1866,19 @@
       "marat-habibulin",
       "pavel-s",
       "polina-perevalova",
+      "rustam-mushraipov"
+    ],
+    "2026-12-17": [
+      "alena-grishkovets",
+      "artem-ermolaev",
+      "dmitriy-sivuhin",
+      "igor",
+      "kristina-dunina",
+      "kristina-marchenko",
+      "lesha-nikitin",
+      "pavel-s",
+      "polina-perevalova",
+      "ruslan-mamedov",
       "rustam-mushraipov"
     ]
   },
@@ -2932,6 +2973,56 @@
         "polina-perevalova"
       ],
       "minutes": 1,
+      "format": 4
+    },
+    {
+      "id": "demo-118",
+      "meeting": "2026-12-17",
+      "project": "smaz",
+      "presenters": [
+        "artem-ermolaev"
+      ],
+      "minutes": 4,
+      "format": 4
+    },
+    {
+      "id": "demo-119",
+      "meeting": "2026-12-17",
+      "project": "instagram-serial-pro-moy-2017-god",
+      "presenters": [
+        "kristina-marchenko"
+      ],
+      "minutes": 11,
+      "format": 2
+    },
+    {
+      "id": "demo-120",
+      "meeting": "2026-12-17",
+      "project": "napisanie-muzyki",
+      "presenters": [
+        "kristina-dunina"
+      ],
+      "minutes": 3,
+      "format": 1
+    },
+    {
+      "id": "demo-121",
+      "meeting": "2026-12-17",
+      "project": "portfolio-2",
+      "presenters": [
+        "ruslan-mamedov"
+      ],
+      "minutes": 6,
+      "format": 4
+    },
+    {
+      "id": "demo-122",
+      "meeting": "2026-12-17",
+      "project": "aside",
+      "presenters": [
+        "lesha-nikitin"
+      ],
+      "minutes": 3,
       "format": 4
     }
   ],
